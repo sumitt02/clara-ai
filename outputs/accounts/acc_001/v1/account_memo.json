@@ -1,0 +1,33 @@
+{
+    "account_id": "08bd9416",
+    "company_name": "Electrical Contractor Business",
+    "business_hours": {
+        "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ],
+        "start": "9:00 AM",
+        "end": "5:00 PM",
+        "timezone": "EST"
+    },
+    "office_address": null,
+    "services_supported": [
+        "Electrical Contracting"
+    ],
+    "emergency_definition": null,
+    "emergency_routing_rules": null,
+    "non_emergency_routing_rules": null,
+    "call_transfer_rules": {
+        "timeout_seconds": 300,
+        "retry_attempts": 3,
+        "fallback_message": "We're unable to connect you at this time. Please leave your contact information and we will get back to you shortly."
+    },
+    "integration_constraints": null,
+    "after_hours_flow_summary": null,
+    "office_hours_flow_summary": null,
+    "questions_or_unknowns": [],
+    "notes": "Ben's business offers a 12-month term with the same price after the initial three months, provided the client decides to continue. The billing process is linked to the client's shared payment details."
+}
